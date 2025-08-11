@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="96373009-7f93-47c0-ac59-3ac56a63fd9f" ChangeDateTime="08/05/2025 10:08:16">
+    <Property Name="ElementName" Value="[dbo].[FK_User_Details_ToTable]" />
+    <Property Name="ElementType" Value="SqlForeignKeyConstraint" />
+    <Property Name="ParentElementName" Value="[dbo].[User_Details]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="[FK_Company_details]" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="aa670ff7-0d36-4b8f-a4c8-416f3726062b" ChangeDateTime="08/05/2025 10:21:06">
+    <Property Name="ElementName" Value="[dbo].[mas_items].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[mas_items]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="item_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7f320fcc-0e38-4184-92a9-0aaa9d9155fe" ChangeDateTime="08/05/2025 10:22:51">
+    <Property Name="ElementName" Value="[dbo].[mas_items].[item_id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[mas_items]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Item_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="baa79962-e7cf-4b71-b2e2-8d84ac24d0ac" ChangeDateTime="08/05/2025 10:23:12">
+    <Property Name="ElementName" Value="[dbo].[mas_items].[Item_id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[mas_items]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="item_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="3527b156-7ac6-44e3-8460-dc25d3fe6f69" ChangeDateTime="08/05/2025 10:23:42">
+    <Property Name="ElementName" Value="[dbo].[mas_items].[Company_id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[mas_items]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="company_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="4cdf0f83-191e-46df-b49f-76b54ce441fe" ChangeDateTime="08/05/2025 10:23:48">
+    <Property Name="ElementName" Value="[dbo].[mas_items].[created]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[mas_items]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="createdby_userid" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="02ad7fa0-c588-4e63-aaf2-5c21fc4c4177" ChangeDateTime="08/05/2025 10:24:16">
+    <Property Name="ElementName" Value="[dbo].[mas_items].[created]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[mas_items]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="createdon" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="bba78d0a-b4fc-43ff-8c56-dcc9662af2ce" ChangeDateTime="08/05/2025 10:35:42">
+    <Property Name="ElementName" Value="[dbo].[item_batch_details].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[item_batch_details]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="batch" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="57d765a4-e7d6-435e-8c72-a3f692ccd6a3" ChangeDateTime="08/05/2025 10:36:09">
+    <Property Name="ElementName" Value="[dbo].[item_batch_details].[batch]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[item_batch_details]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="batch_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="1601221d-6d2d-4689-95a3-6b4bd9c627ab" ChangeDateTime="08/05/2025 10:53:11">
+    <Property Name="ElementName" Value="[dbo].[bills].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[bills]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="bill_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="276a4d5d-89c6-4720-a1ba-d040ef5b9b0c" ChangeDateTime="08/05/2025 10:54:31">
+    <Property Name="ElementName" Value="[dbo].[bills].[item_id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[bills]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="company_id" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="02a9aa62-613d-480f-8c5e-82286cdede3b" ChangeDateTime="08/05/2025 11:06:37">
+    <Property Name="ElementName" Value="[dbo].[billdetails].[batch_number]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[billdetails]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="batch_name" />
+  </Operation>
+</Operations>
